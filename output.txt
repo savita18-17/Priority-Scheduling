@@ -1,0 +1,33 @@
+PRIORITY SCHEDULING SIMULATOR (NON-PREEMPTIVE)
+Smaller priority number = higher priority
+----------------------------------------------
+Enter number of processes (1-20): 2
+P1 arrival time (>= 0): 0
+P1 burst time (>= 1): 2
+P1 priority (1-100): 2
+P2 arrival time (>= 0): 6
+P2 burst time (>= 1): 3
+P2 priority (1-100): 1
+
+Algorithm: Priority Scheduling, NON-PREEMPTIVE
+
+Step trace
+Step  Interval  Running  Priority  Burst  Waiting after (priority)
+1     0-2       P1       2         2      empty
+2     2-6       idle     -         4      -
+3     6-9       P2       1         3      empty
+
+Execution order: P1 -> idle -> P2
+
+Gantt chart:
+| P1   | idle | P2   |
+0      2      6      9
+
+Process  Arrival  Burst   Priority  Completion  Turnaround  Waiting   Response
+P1       0        2       2         2           2           0         0
+P2       6        3       1         9           3           0         0
+
+Average turnaround time = 2.50
+Average waiting time    = 0.00
+Average response time   = 0.00
+Total time = 9, CPU utilization = 55.56% 
